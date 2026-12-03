@@ -2380,6 +2380,8 @@
   }
 
   .product-tabs {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 2px;
     overflow: hidden;
     padding: 4px;
@@ -2387,22 +2389,23 @@
 
   .product-tab {
     min-width: 0;
-    flex: 1 1 0;
+    justify-content: center;
+    padding-inline: 1px;
     gap: 0;
-    padding-inline: 2px;
     font-size: 9px;
   }
 
   .product-tab-content {
+    display: block;
+    max-width: 100%;
     min-width: 0;
-    gap: 4px;
     overflow: hidden;
-    white-space: nowrap;
     text-overflow: ellipsis;
+    white-space: nowrap;
   }
 
   .stallo-site .product-tab {
-    font-size: 9.5px;
+    font-size: 9px;
   }
 
   .product-tab-content svg {
